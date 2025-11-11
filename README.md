@@ -1,0 +1,2 @@
+# Readdata
+write hello world
